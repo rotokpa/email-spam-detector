@@ -7,3 +7,4 @@ data/*
 .ipynb_checkpoints/
 # Fine-tuned transformer checkpoints
 notebooks/models/
+.env.local
